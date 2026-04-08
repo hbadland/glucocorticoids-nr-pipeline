@@ -1,4 +1,4 @@
-# gc_qsar_pipeline
+# GC AI in Drug Discovery Proposal Pipeline
 
 **Computational pipeline for Year 1 of GRα-selective drug discovery**
 Submitted to support a research proposal in AI for Drug Discovery at Imperial College London.
@@ -17,9 +17,6 @@ Access via data/nura.csv is not possible due to data sharing restrictions. Pleas
 ---
 
 ## Environment setup
-
-Requires Python 3.8+.
-
 ```bash
 pip install -r requirements.txt
 ```
@@ -49,8 +46,8 @@ Figures saved to `results/`:
 
 ## References
 
-1. C. Valsecchi, F. Grisoni, G. Moro, F. Ruggiu, M. Santagati, E. Benfenati and G. Schneider, *Toxicol. Appl. Pharmacol.*, 2020, **407**, 115244, DOI: 10.1016/j.taap.2020.115244.
+1. C. Valsecchi, F. Grisoni, S. Motta, L. Bonati, D. Ballabio, *Toxicol. Appl. Pharmacol.*, 2020, **407**, 115244, DOI: 10.1016/j.taap.2020.115244.
 
-2. R. Ramaprasad, D. L. Bhatt, P. Wang and M. Viswanathan, *Briefings Bioinf.*, 2022, **23**, bbab444, DOI: 10.1093/bib/bbab444.
+2. A. S. E. Ramaprasad, M. T. Smith, D. McCoy, A. E. Hubbard, M. A. La Merrill and K. A. Durkin, Briefings Bioinf., 2022, 23, bbac114, DOI: 10.1093/bib/bbac114.
 
 3. C. Valsecchi, F. Grisoni, V. Consonni, R. Todeschini and E. Benfenati, *J. Chemom.*, 2022, **36**, e3325, DOI: 10.1002/cem.3325.
